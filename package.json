@@ -18,7 +18,7 @@
 		"random-item": "^4.0.0",
 		"telegraf-middleware-console-time": "^3.0.0",
 		"telegraf-wikibase": "^0.14.0",
-		"wikibase-sdk": "^11.6.6",
+		"wikibase-sdk": "^12.0.1",
 		"wikidata-person-names": "^1.2.1"
 	},
 	"devDependencies": {
