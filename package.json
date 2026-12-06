@@ -1,5 +1,4 @@
 {
-	"name": "bastion-siege-clone",
 	"private": true,
 	"license": "MIT",
 	"type": "module",
@@ -22,7 +21,7 @@
 		"wikidata-person-names": "^1.2.1"
 	},
 	"devDependencies": {
-		"@types/node": "^24.10.1",
+		"@types/node": "^26.6.11",
 		"oxfmt": "^0.81.0",
 		"oxlint": "^1.96.0",
 		"oxlint-tsgolint": "^7.0.2009",
@@ -34,6 +33,6 @@
 		}
 	},
 	"engines": {
-		"node": ">=24"
+		"node": ">=26"
 	}
 }

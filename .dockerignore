@@ -2,13 +2,10 @@
 *.md
 **/*.test.*
 **/test.*
-dist
 Dockerfile
 node_modules
 test
 tsconfig.json
-
-botfather-settings
 
 # botfiles
 sessions
